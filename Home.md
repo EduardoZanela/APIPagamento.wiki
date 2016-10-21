@@ -4,4 +4,4 @@ APIs:
 - [Omnipay](Omnipay)
 -  [Stripe](Stripe)
 -  [Paypal](Paypal)
-- PagSeguro
+- PagSeguro(PagSeguro)
