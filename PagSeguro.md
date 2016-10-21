@@ -1,5 +1,3 @@
-PagSeguro
-
 Integração API PagSeguro
 
 Para iniciar a integração com a API do apgseguro deve-se criar uma conta no ambiente de teste fornecido pela empresa, acessivel pelo link https://sandbox.pagseguro.uol.com.br/, a qual ira prover uma conta de vendedor para gerenciar as suas vendas e uma conta de comprador para poder testar na sua loja virtual.
