@@ -28,3 +28,7 @@ payerid -> id do pagador retronado na url
 returnUrl -> url de retorno quando usuario fechar compra
 
 cancelUrl -> url caso o usuario cancele a compra
+
+# Item
+É obrigatório passar o código do produto:
+- code
