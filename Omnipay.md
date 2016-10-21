@@ -20,7 +20,7 @@ São utilizados parâmetros padrão (entre os gateways) para diversas classes, c
 - cvv
 - expiryMonth
 - expiryYear
-- email
+- email (opcional)
 
 
 Home: https://github.com/thephpleague/omnipay
