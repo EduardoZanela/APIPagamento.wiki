@@ -8,12 +8,15 @@ Foram utilizados os seguintes gateways de backend:
 São utilizados parâmetros padrão (entre os gateways) para diversas classes, como itens de compra (Item) e dados do cartão (CreditCard).
 
 # Item
+Item de compra.
 - name
 - description
 - quantity
 - price
 
 # CreditCard
+O cartão é validado automaticamente ao tentar enviar uma transação que o contém.
+Também pode ser validado pelo método *validate*. Ex.: $card->validate().
 - firstName
 - lastName
 - number
